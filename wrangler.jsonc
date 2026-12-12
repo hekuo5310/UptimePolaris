@@ -26,6 +26,9 @@
   "analytics_engine_datasets": [
     { "binding": "UPTIME", "dataset": "uptimepolaris" }
   ],
+  "r2_buckets": [
+    { "binding": "THEMES", "bucket_name": "uptimepolaris", "jurisdiction": "eu" }
+  ],
   "queues": {
     "producers": [{ "binding": "CHECK_QUEUE", "queue": "uptimepolaris" }],
     "consumers": [
